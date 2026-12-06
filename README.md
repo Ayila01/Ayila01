@@ -1,7 +1,7 @@
 <div align="center">
 
 # 👋 Hi, I'm Ayila KOUKPOLOU                                    
-
+ 
 ### 💻 Data & Dev Enthusiast
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Data+Analytics+%7C+Business+Intelligence;Software+Development+%7C+REST+APIs;Python+%7C+SQL+%7C+Laravel+%7C+Power+BI;Building+%7C+Analysing+%7C+Learning" alt="Typing animation" />
